@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Web | LivaSoft y Centro de Apoyo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .encabezado {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .encabezado h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .encabezado p {
+      color: #94a3b8;
+      font-size: 16px;
+    }
+
+    .contenedor-tarjetas {
+      display: flex;
+      gap: 25px;
+      max-width: 800px;
+      width: 100%;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .tarjeta {
+      background-color: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 16px;
+      padding: 35px 25px;
+      flex: 1;
+      min-width: 280px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    .tarjeta-livasoft:hover {
+      border-color: #38bdf8;
+    }
+
+    .tarjeta-centro:hover {
+      border-color: #f87171;
+    }
+
+    .etiqueta {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .color-azul { color: #38bdf8; }
+    .color-rojo { color: #f87171; }
+
+    .tarjeta h2 {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .tarjeta p {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+
+    .boton {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .btn-azul {
+      background-color: #38bdf8;
+      color: #0f172a;
+    }
+
+    .btn-rojo {
+      background-color: #f87171;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="encabezado">
+    <h1>Proyectos de Desarrollo Web</h1>
+    <p>Selecciona el sitio web que deseas visitar</p>
+  </div>
+
+  <div class="contenedor-tarjetas">
+    
+    <!-- ENLACE 1: EMPRESA LIVASOFT -->
+    <a href="livasoft/index.html" target="_blank" class="tarjeta tarjeta-livasoft">
+      <div>
+        <div class="etiqueta color-azul">Empresa de Desarrollo</div>
+        <h2>LivaSoft</h2>
+        <p>Sitio web corporativo, servicios tecnológicos y soluciones digitales.</p>
+      </div>
+      <span class="boton btn-azul">Visitar LivaSoft →</span>
+    </a>
+
+    <!-- ENLACE 2: CENTRO DE APOYO -->
+    <a href="index.html" target="_blank" class="tarjeta tarjeta-centro">
+      <div>
+        <div class="etiqueta color-rojo">Educación Inclusiva</div>
+        <h2>Centro de Apoyo</h2>
+        <p>Centro de Educación Especial Fe y Alegría “Santa Catalina de Siena”.</p>
+      </div>
+      <span class="boton btn-rojo">Visitar Centro de Apoyo →</span>
+    </a>
+
+  </div>
+
+</body>
+</html>
