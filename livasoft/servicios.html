@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios web educativos, paquetes por sprints y mantenimiento digital de LivaSoft para colegios y academias.">
+  <title>Servicios | LivaSoft - Páginas Web Educativas</title>
+  <link rel="icon" type="image/png" href="img/logo-livasoft.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- HEADER + NAVBAR -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-livasoft" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo-livasoft.png" alt="Logotipo oficial de LivaSoft" width="38" height="38">
+          <span>LivaSoft</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLivaSoft" aria-controls="navLivaSoft" aria-expanded="false" aria-label="Mostrar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navLivaSoft">
+          <ul class="navbar-nav mx-auto gap-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="servicios.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+            <button id="btnTema" class="btn btn-sm btn-outline-livasoft" type="button">Modo Oscuro</button>
+            <a href="contacto.html" class="btn btn-livasoft">Cotizar web</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SERVICIOS WEB EDUCATIVOS CON LAS 4 IMÁGENES JPG -->
+    <section class="bloque-claro">
+      <div class="container">
+        <h1 class="display-5 mb-2">Servicios Web Educativos</h1>
+        <p class="mb-4" style="color: var(--texto-secundario);">
+          Desarrollamos cada sitio con HTML5 semántico, CSS3 y Bootstrap 5 bajo estándares W3C, adaptados a las necesidades de colegios, academias, centros de nivelación y empresas.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-livasoft">
+              <img src="img/servicio-corporativa.jpg" alt="Ilustración de página web corporativa para colegios" class="img-fluid rounded mb-3 object-fit-cover w-100" style="height: 150px;">
+              <h2 class="h5">Web Corporativa</h2>
+              <p class="small mb-0" style="color: var(--texto-secundario);">
+                Portal completo para colegios y centros de apoyo con la imagen de tu marca.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-livasoft">
+              <img src="img/servicio-landing.jpg" alt="Ilustración de landing page promocional para cursos" class="img-fluid rounded mb-3 object-fit-cover w-100" style="height: 150px;">
+              <h2 class="h5">Landing Page</h2>
+              <p class="small mb-0" style="color: var(--texto-secundario);">
+                Página promocional enfocada en cursos vacacionales o inscripciones rápidas.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-livasoft">
+              <img src="img/servicio-identidad.jpg" alt="Ilustración de diseño de identidad visual digital" class="img-fluid rounded mb-3 object-fit-cover w-100" style="height: 150px;">
+              <h2 class="h5">Identidad Visual</h2>
+              <p class="small mb-0" style="color: var(--texto-secundario);">
+                Logotipo, paleta de colores y tipografía institucional para tu presencia web.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-livasoft">
+              <img src="img/servicio-soporte.jpg" alt="Ilustración de mantenimiento y soporte técnico web" class="img-fluid rounded mb-3 object-fit-cover w-100" style="height: 150px;">
+              <h2 class="h5">Mantenimiento</h2>
+              <p class="small mb-0" style="color: var(--texto-secundario);">
+                Actualización de horarios, precios, rediseño web y soporte técnico continuo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLA DE PAQUETES Y ENTREGABLES POR SPRINTS -->
+    <section class="bloque-alterno">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+          <div>
+            <span class="eyebrow">PLANES Y ENTREGABLES POR SPRINTS</span>
+            <h2 class="h1 mb-0">Paquetes para Academias y Colegios</h2>
+          </div>
+          <button type="button" class="btn btn-outline-livasoft" data-bs-toggle="modal" data-bs-target="#modalRequisitos">
+            Ver requisitos
+          </button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-bordered tabla-livasoft align-middle">
+            <thead>
+              <tr>
+                <th>Paquete Web</th>
+                <th>Páginas Incluidas</th>
+                <th>Tiempo de Entrega (Scrum)</th>
+                <th>Inversión Referencial</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Landing de Captación</strong></td>
+                <td>1 página (Hero, cursos, formulario)</td>
+                <td>1 Sprint (1 semana)</td>
+                <td>Bs. 450</td>
+              </tr>
+              <tr>
+                <td><strong>Portal Centro de Apoyo / Academia</strong></td>
+                <td>4 páginas (Inicio, Nosotros, Servicios, Contacto)</td>
+                <td>3 Sprints (3 semanas)</td>
+                <td>Bs. 850</td>
+              </tr>
+              <tr>
+                <td><strong>Portal Institucional Completo</strong></td>
+                <td>6+ páginas + galería + mapa + tienda/catálogo</td>
+                <td>4 Sprints (4 semanas)</td>
+                <td>Bs. 1.200</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <aside class="bloque-claro text-center">
+      <div class="container">
+        <h2 class="h2 mb-3">¿Necesitas un sitio web para tu institución educativa?</h2>
+        <a href="contacto.html" class="btn btn-livasoft">Solicitar cotización</a>
+      </div>
+    </aside>
+  </main>
+
+  <!-- MODAL BOOTSTRAP 5 -->
+    <div class="modal fade" id="modalRequisitos" tabindex="-1" role="dialog" aria-labelledby="tituloModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-dark">
+        <div class="modal-header" style="background-color: #0B2F42; color: #FFFFFF;">
+          <h3 class="modal-title h5" id="tituloModal">Requisitos para iniciar tu portal educativo</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="mb-0">
+            <li>Nombre del colegio, academia o centro de apoyo y logotipo (si cuenta con uno).</li>
+            <li>Detalle de materias, niveles educativos, horarios y tarifas.</li>
+            <li>Fotografías del plantel docente e instalaciones.</li>
+            <li>Teléfono/WhatsApp, correo electrónico y ubicación exacta para Google Maps.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html" class="btn btn-livasoft">Ir a Contacto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER 3 COLUMNAS -->
+  <footer class="footer-livasoft">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <h3 class="h5 mb-1">LivaSoft</h3>
+          <p class="small mb-0">Páginas web para colegios, academias y empresas</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6 mb-1">Enlaces</h3>
+          <p class="small mb-0">
+            <a href="index.html">Inicio</a> ·
+            <a href="nosotros.html">Nosotros</a> ·
+            <a href="servicios.html">Servicios</a> ·
+            <a href="contacto.html">Contacto</a>
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6 mb-1">Contacto</h3>
+          <p class="small mb-0">+591 74968084 · contacto@livasoft.bo · Santa Cruz</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

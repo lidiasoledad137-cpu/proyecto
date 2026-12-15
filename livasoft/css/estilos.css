@@ -1,0 +1,260 @@
+@import url('https://googleapis.com');
+
+:root {
+  /* Paleta oficial LivaSoft */
+  --color-petroleo: #028DB2;
+  --color-cian: #14A3C7;
+  --color-celeste: #50D7F5;
+  --color-profundo: #0B2F42;
+  --color-gris-azulado: #4F6B78;
+  --color-blanco-hielo: #F3FAFD;
+  --color-blanco: #FFFFFF;
+  --color-borde: #D6EAF2;
+
+  /* Variables dinámicas Modo Claro / Oscuro */
+  --bg-principal: var(--color-blanco-hielo);
+  --bg-alterno: #E6F4FA;
+  --bg-tarjeta: var(--color-blanco);
+  --texto-principal: var(--color-profundo);
+  --texto-secundario: var(--color-gris-azulado);
+  --bg-navbar: var(--color-blanco);
+}
+
+[data-theme="dark"] {
+  --bg-principal: #071E2B;
+  --bg-alterno: #0A2738;
+  --bg-tarjeta: #0B2F42;
+  --texto-principal: #F3FAFD;
+  --texto-secundario: #B8D4E0;
+  --bg-navbar: #051620;
+  --color-borde: #184A63;
+}
+
+/* Modelo de caja global */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-principal);
+  color: var(--texto-principal);
+  line-height: 1.6;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-petroleo);
+  margin-bottom: 0.45rem;
+}
+
+/* Navbar responsive */
+.navbar-livasoft {
+  background-color: var(--bg-navbar);
+  border-bottom: 2px solid var(--color-borde);
+  padding: 0.85rem 0;
+}
+
+.navbar-brand {
+  color: var(--texto-principal) !important;
+  font-size: 1.35rem;
+}
+
+.navbar-brand span {
+  color: var(--color-cian);
+}
+
+.nav-link {
+  color: var(--texto-principal) !important;
+  font-weight: 500;
+  position: relative;
+  margin: 0 0.4rem;
+  transition: color 0.25s ease;
+}
+
+/* Pseudo-clases y pseudo-elementos */
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+  color: var(--color-petroleo) !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-cian);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Botones personalizados */
+.btn-livasoft {
+  background-color: var(--color-cian);
+  color: #FFFFFF;
+  border: 2px solid var(--color-cian);
+  font-weight: 600;
+  padding: 0.6rem 1.35rem;
+  border-radius: 6px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-livasoft:hover,
+.btn-livasoft:focus {
+  background-color: var(--color-petroleo);
+  border-color: var(--color-petroleo);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.btn-outline-livasoft {
+  background-color: transparent;
+  color: var(--color-petroleo);
+  border: 2px solid var(--color-petroleo);
+  font-weight: 600;
+  padding: 0.55rem 1.25rem;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-livasoft:hover,
+.btn-outline-livasoft:focus {
+  background-color: var(--color-petroleo);
+  color: #FFFFFF;
+}
+
+/* Secciones según estructura de Wireframes */
+.bloque-claro {
+  background-color: var(--bg-principal);
+  padding: 4rem 0;
+}
+
+.bloque-alterno {
+  background-color: var(--bg-alterno);
+  padding: 4rem 0;
+  border-top: 1px solid var(--color-borde);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+/* Tarjetas y contenedores */
+.tarjeta-livasoft {
+  background-color: var(--bg-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-livasoft:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(2, 141, 178, 0.14);
+  border-color: var(--color-cian);
+}
+
+.caja-icono {
+  background-color: rgba(20, 163, 199, 0.12);
+  color: var(--color-petroleo);
+  border: 1px dashed var(--color-cian);
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* CSS Grid para Galería y Equipo */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.galeria-grid figure {
+  background-color: var(--bg-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Animación sutil @keyframes (Extra sección E) */
+@keyframes pulsoSuave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animar-flotante {
+  animation: pulsoSuave 4s ease-in-out infinite;
+}
+
+/* Tabla con pseudo-clase :nth-child */
+.tabla-livasoft {
+  background-color: var(--bg-tarjeta);
+  color: var(--texto-principal);
+}
+
+.tabla-livasoft thead {
+  background-color: var(--color-profundo);
+  color: #FFFFFF;
+}
+
+.tabla-livasoft tbody tr:nth-child(even) {
+  background-color: rgba(2, 141, 178, 0.07);
+}
+
+/* Accesibilidad en formularios */
+.form-control:focus {
+  border-color: var(--color-cian);
+  box-shadow: 0 0 0 0.2rem rgba(20, 163, 199, 0.25);
+}
+
+/* Footer */
+.footer-livasoft {
+  background-color: var(--color-profundo);
+  color: #F3FAFD;
+  padding: 2.5rem 0 1.75rem;
+  border-top: 4px solid var(--color-cian);
+}
+
+.footer-livasoft a {
+  color: var(--color-celeste);
+  text-decoration: none;
+}
+
+.footer-livasoft a:hover {
+  text-decoration: underline;
+}
+
+/* Media Queries para móvil y tablet */
+@media (max-width: 768px) {
+  .bloque-claro, .bloque-alterno {
+    padding: 2.75rem 0;
+  }
+}
+
