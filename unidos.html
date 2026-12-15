@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos Web | LivaSoft & Centro Santa Catalina de Siena</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #12151f; color: #ffffff; height: 100vh; display: flex; flex-direction: column; }
+    .barra-superior { background-color: #0b0d14; padding: 12px 20px; text-align: center; border-bottom: 2px solid #2b3248; font-size: 16px; letter-spacing: 1px; color: #a8b2d1; }
+    .contenedor-doble { display: flex; flex: 1; gap: 16px; padding: 16px; overflow: hidden; }
+    .cuadro-proyecto { flex: 1; display: flex; flex-direction: column; background-color: #1c2030; border: 2px solid #363f5c; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); }
+    .cabecera-cuadro { background-color: #161926; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #363f5c; }
+    .titulo-letras { font-size: 17px; font-weight: bold; letter-spacing: 0.5px; }
+    .color-livasoft { color: #4dabf7; }
+    .color-centro { color: #ff6b6b; }
+    .btn-abrir { background-color: #2b3248; color: #ffffff; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 13px; transition: background 0.2s; }
+    .btn-abrir:hover { background-color: #4dabf7; color: #000000; }
+    iframe { width: 100%; height: 100%; border: none; background-color: #ffffff; }
+    @media (max-width: 850px) { body { height: auto; } .contenedor-doble { flex-direction: column; } iframe { height: 550px; } }
+  </style>
+</head>
+<body>
+
+  <header class="barra-superior">
+    PORTAFOLIO DE PROYECTOS WEB — DESARROLLO Y DISEÑO
+  </header>
+
+  <main class="contenedor-doble">
+    <!-- CUADRO 1: EMPRESA LIVASOFT -->
+    <section class="cuadro-proyecto">
+      <div class="cabecera-cuadro">
+        <span class="titulo-letras color-livasoft">EMPRESA: LIVASOFT</span>
+        <a href="livasoft/index.html" target="_blank" class="btn-abrir">Abrir completa ↗</a>
+      </div>
+      <iframe src="livasoft/index.html" title="Sitio Web LivaSoft"></iframe>
+    </section>
+
+    <!-- CUADRO 2: CENTRO DE EDUCACIÓN ESPECIAL -->
+    <section class="cuadro-proyecto">
+      <div class="cabecera-cuadro">
+        <span class="titulo-letras color-centro">CENTRO DE EDUCACIÓN ESPECIAL</span>
+        <a href="index.html" target="_blank" class="btn-abrir">Abrir completa ↗</a>
+      </div>
+      <iframe src="index.html" title="Sitio Web Centro Santa Catalina de Siena"></iframe>
+    </section>
+  </main>
+
+</body>
+</html>
